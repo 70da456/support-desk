@@ -1,0 +1,19 @@
+[project]
+name = "support-desk"
+version = "0.1.0"
+description = "Store customer-support assistant: answers from policy documents and opens tickets"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.115",
+    "openai>=1.50",
+    "pydantic-settings>=2.4",
+    "structlog>=24.1",
+    "pypdf>=5.0",
+    "python-multipart>=0.0.9",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
